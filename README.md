@@ -4,13 +4,13 @@ A modern recipe discovery application built with **React**, **Redux Toolkit**, *
 
 ## ✨ Features
 
-* 🏠 **Home Page** — Explore featured recipe content
-* 🔎 **Browse Recipes** — Discover and browse available recipes
-* 📖 **Recipe Details** — View detailed information for individual recipes
-* ❤️ **Saved Recipes** — Save recipes and access them from a dedicated section
-* 🧭 **Client-Side Routing** — Navigate between pages using React Router
-* 🗃️ **Centralized State Management** — Manage recipe state using Redux Toolkit
-* 🧩 **Reusable Components** — Modular cards, navigation, carousel, and layout components
+* 🍽️ **Dynamic Recipes** — Fetches recipe data from TheMealDB API
+* 🔀 **Random Recipes** — Retrieves random meals using the API
+* 📖 **Recipe Details** — Displays ingredients, measurements, instructions, category, and cuisine
+* ❤️ **Saved Recipes** — Save recipes for later access
+* 🧭 **Client-Side Routing** — Navigate between different application views
+* 🗃️ **Redux State Management** — Manage recipe and saved-recipe state centrally
+* 🧩 **Reusable Components** — Modular recipe cards, navigation, carousel, and detail components
 * 📱 **Responsive UI** — Designed for different screen sizes
 
 ## 🛠️ Tech Stack
@@ -23,6 +23,34 @@ A modern recipe discovery application built with **React**, **Redux Toolkit**, *
 * **Tailwind CSS** — Styling and responsive layouts
 * **DaisyUI** — UI components
 * **Vite** — Development and build tooling
+
+## 🌐 API Integration
+
+This project uses **TheMealDB API** to retrieve recipe data dynamically.
+
+### Endpoint
+
+```text
+https://www.themealdb.com/api/json/v1/1/random.php
+```
+
+The API returns the recipe data as JSON, which is then consumed by the React application and displayed through reusable components.
+
+### Request Flow
+
+```text
+ TheMealDB API
+      ↓
+   Fetch data
+      ↓
+   React App
+      ↓
+ Redux Toolkit
+      ↓
+Reusable Components
+      ↓
+ Recipe UI
+```
 
 ## 🧠 Application Structure
 
